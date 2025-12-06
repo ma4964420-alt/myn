@@ -1,0 +1,60 @@
+body{
+    margin:0;
+}
+
+.l{
+   margin-left: 20PX;
+}
+
+.o{
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: space-between
+}
+
+.K{
+    margin-right: 10px;
+}
+
+.nm{
+   display: flex;
+   gap: 12px;
+   padding-top: 3px;
+}
+
+.fg{
+    display: flex;
+    background-color: rgb(255, 255, 255);
+}
+
+.y{
+    margin-left: 20px;
+}
+
+.y button{
+    background-color: rgb(54, 54, 244);
+    color: aliceblue;
+    border-radius:5px;
+    border: blue;
+    padding: 10px;
+}
+
+.d img{
+    margin-left: 13px;
+}
+
+.a{
+    padding-top: 50px;
+}
+
+@media screen and (max-width:400) {
+    body{
+        width: 100%;
+    }
+}
+
+@media screen and (min-width:401px) and (max-width:600) {
+    body{
+        width: 40%;
+    }
+}
